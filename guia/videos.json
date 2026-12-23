@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "IMHNOdQN5dQ",
+   "titulo": "Pare de vigiar o Claude Code: 3 novidades do Claude Code 2.0 #shorts",
+   "data": "2026-11-05",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
+   "id": "-0c8o2AH2a8",
+   "titulo": "13 novidades do Claude Code na prática, para quem não programa (não existe \"Claude Code 2.0\")",
+   "data": "2026-11-04",
+   "canal": "",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "fonte": "manual"
+  }
+ ]
+}
