@@ -36,6 +36,31 @@ Os 13 prompts em texto puro, para copiar: [`prompts/`](prompts/) (PT, EN, ES).
 
 "Claude Code 2.0" é o apelido do pacote de novidades das versões 2.1.x. Fatos conferidos na documentação oficial em 01/11/2026.
 
+## Quanto custa
+
+O guia e os prompts são gratuitos. Para usar, você precisa de um plano pago do Claude (Pro, Max ou Ultra); confira o preço no site oficial. Os prompts gastam o limite desse plano. O kit não pede chave de API nem cobra por uso.
+
+- **🧠 IA:** O Claude escreve roteiros e posts, pesquisa, monta slides e usa apps e sites por você. Cada pedido gasta o limite do seu plano, e cada ajudante aberto gasta mais.
+- **⚙️ Programa, sem IA:** Ler o guia, copiar os prompts, organizar as conversas em seções e abrir duas lado a lado não gasta IA.
+
+## O que vem no kit
+
+Este kit serve para você testar as 13 novidades do Claude Code no seu trabalho, com pedidos prontos para copiar, colar e adaptar, sem saber programar. Para isso, você recebe:
+
+**Os 13 prompts, por tipo de tarefa**
+
+- **[Organizar o projeto e a equipe](prompts/pt.md)**: pede uma lista de tarefas da semana para o seu projeto e uma tabela de convidados para dividir com a equipe.
+- **[Criar conteúdo a partir de uma aula](prompts/pt.md)**: transforma o roteiro de uma aula em resumo, ideias de cortes, posts e uma apresentação de 7 slides.
+- **[Usar o computador e os sites](prompts/pt.md)**: pede ao Claude para arrumar seus prints em pastas e ler seu canal de vídeos, sem apagar nem publicar nada.
+- **[Pesquisar e escolher a tarefa do dia](prompts/pt.md)**: pede 5 novidades com o link da fonte e, em outro prompt, a tarefa que mais poupa seu tempo hoje.
+- **[Pedidos rápidos e comandos](prompts/pt.md)**: traz uma pergunta rápida e dois comandos: um para acompanhar pelo celular e outro para respostas curtas.
+- **[Instalar ou criar um mod](prompts/pt.md)**: pede ao Claude para ler o código de um mod (extensão que muda o app) antes de instalar, ou criar um pequeno.
+
+**O que vem junto**
+
+- **[Prompts em inglês](prompts/en.md)**: traz os mesmos 13 prompts em inglês, com os exemplos também traduzidos.
+- **[Prompts em espanhol](prompts/es.md)**: traz os mesmos 13 prompts em espanhol, prontos para copiar e colar.
+
 ## O processo, do início ao fim
 
 Legenda: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p` / subagente

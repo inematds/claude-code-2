@@ -99,7 +99,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <style>
   .chip{font-size:.75rem}
   @media(max-width:960px){nav .links a.sec{display:none}}
@@ -168,7 +168,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Este guia mostra, em linguagem simples, as 13 novidades mais úteis do Claude Code, o assistente da Anthropic que trabalha nos seus arquivos e no seu computador. É para quem cria conteúdo, ensina ou toca um negócio e quer usar a IA no dia a dia sem saber programar. Cada novidade traz o que ela resolve, onde ligar, um cuidado e um prompt pronto para colar. Para usar, basta o app do Claude no Mac ou no Windows e um plano pago (Pro, Max ou Ultra); algumas novidades ainda estão em teste ou só nos EUA, e o guia avisa em cada uma.</p>
 </div></section><section id="video" data-gv-secao><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Vídeos</p><h2>Veja o projeto em vídeo</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
@@ -187,6 +187,52 @@
     <div class="card"><h3>📋 Prompt pronto</h3><p>Todo cartão termina com um prompt de exemplo. Clique em Copiar, cole no Claude e troque os nomes pelos seus.</p></div>
     <div class="card"><h3>🧾 Só o que é oficial</h3><p>Nomes e atalhos conferidos na documentação. O que está em teste, pago à parte ou fora do Brasil vem avisado.</p></div>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e os prompts são gratuitos. Para usar, você precisa de um plano pago do Claude (Pro, Max ou Ultra); confira o preço no site oficial. Os prompts gastam o limite desse plano. O kit não pede chave de API nem cobra por uso.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>O Claude escreve roteiros e posts, pesquisa, monta slides e usa apps e sites por você. Cada pedido gasta o limite do seu plano, e cada ajudante aberto gasta mais.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Ler o guia, copiar os prompts, organizar as conversas em seções e abrir duas lado a lado não gasta IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Ler o guia e copiar um prompt pronto</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Colar o prompt no Claude para criar roteiro, tarefas e posts</td><td data-l="Quem faz">🧠 Claude</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Dividir um trabalho grande entre ajudantes</td><td data-l="Quem faz">🧠 Claude</td><td data-l="O que gasta">limite do seu plano, mais por ajudante</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Pedir ao Claude para usar apps do computador ou o navegador embutido</td><td data-l="Quem faz">🧠 Claude</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Pedir slides ou um documento compartilhado</td><td data-l="Quem faz">🧠 Claude</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Pedir ao Claude para conferir e instalar um mod</td><td data-l="Quem faz">🧠 Claude</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+</table></div>
+<p class="cu-n">O que mais pesa no limite é abrir muitos ajudantes: comece com 2 ou 3 e olhe o consumo. O guia não traz preços, e o Claude Motion só aparece nos planos Team e Enterprise.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você testar as 13 novidades do Claude Code no seu trabalho, com pedidos prontos para copiar, colar e adaptar, sem saber programar. Para isso, você recebe tudo o que está na lista abaixo. Os textos são abertos e gratuitos; para usar no Claude, você precisa de um plano pago, e algumas novidades têm acesso limitado.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Os 13 prompts, por tipo de tarefa</h3>
+<ul class="lista sim">
+<li><div><strong>Organizar o projeto e a equipe</strong><span>pede uma lista de tarefas da semana para o seu projeto e uma tabela de convidados para dividir com a equipe.</span></div></li>
+<li><div><strong>Criar conteúdo a partir de uma aula</strong><span>transforma o roteiro de uma aula em resumo, ideias de cortes, posts e uma apresentação de 7 slides.</span></div></li>
+<li><div><strong>Usar o computador e os sites</strong><span>pede ao Claude para arrumar seus prints em pastas e ler seu canal de vídeos, sem apagar nem publicar nada.</span></div></li>
+<li><div><strong>Pesquisar e escolher a tarefa do dia</strong><span>pede 5 novidades com o link da fonte e, em outro prompt, a tarefa que mais poupa seu tempo hoje.</span></div></li>
+<li><div><strong>Pedidos rápidos e comandos</strong><span>traz uma pergunta rápida e dois comandos: um para acompanhar pelo celular e outro para respostas curtas.</span></div></li>
+<li><div><strong>Instalar ou criar um mod</strong><span>pede ao Claude para ler o código de um mod (extensão que muda o app) antes de instalar, ou criar um pequeno.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Prompts em inglês</strong><span>traz os mesmos 13 prompts em inglês, com os exemplos também traduzidos.</span></div></li>
+<li><div><strong>Prompts em espanhol</strong><span>traz os mesmos 13 prompts em espanhol, prontos para copiar e colar.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

@@ -36,6 +36,31 @@ Los 13 prompts en texto sin formato, listos para copiar: [`prompts/`](prompts/) 
 
 «Claude Code 2.0» es el apodo del conjunto de novedades de las versiones 2.1.x. Datos verificados en la documentación oficial el 01/11/2026.
 
+## Cuánto cuesta
+
+La guía y los prompts son gratuitos. Para usarlos, necesitas un plan de pago de Claude (Pro, Max o Ultra); consulta el precio en el sitio oficial. Los prompts gastan el límite de ese plan. El kit no pide clave de API ni cobra por uso.
+
+- **🧠 IA:** Claude escribe guiones y posts, investiga, arma diapositivas y usa apps y sitios por ti. Cada pedido gasta el límite de tu plan, y cada ayudante abierto gasta más.
+- **⚙️ Programa, sin IA:** Leer la guía, copiar los prompts, organizar las conversaciones en secciones y abrir dos lado a lado no gasta IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a probar las 13 novedades de Claude Code en tu trabajo, con prompts listos para copiar, pegar y adaptar, sin saber programar. Para eso, recibes lo siguiente:
+
+**Los 13 prompts, por tipo de tarea**
+
+- **[Organizar el proyecto y el equipo (en portugués)](prompts/pt.md)**: pide una lista de tareas de la semana para tu proyecto y una tabla de invitados para compartir con el equipo.
+- **[Crear contenido a partir de una clase (en portugués)](prompts/pt.md)**: transforma el guion de una clase en resumen, ideas de clips, publicaciones y una presentación de 7 diapositivas.
+- **[Usar la computadora y los sitios web (en portugués)](prompts/pt.md)**: le pide a Claude que ordene tus capturas de pantalla en carpetas y lea tu canal de videos, sin borrar ni publicar nada.
+- **[Investigar y elegir la tarea del día (en portugués)](prompts/pt.md)**: pide 5 novedades con el enlace de la fuente y, en otro prompt, la tarea que más tiempo te ahorra hoy.
+- **[Pedidos rápidos y comandos (en portugués)](prompts/pt.md)**: trae una pregunta rápida y dos comandos: uno para seguir el trabajo desde el celular y otro para respuestas cortas.
+- **[Instalar o crear un mod (en portugués)](prompts/pt.md)**: le pide a Claude que lea el código de un mod (extensión que cambia la app) antes de instalarlo, o que cree uno pequeño.
+
+**Qué incluye**
+
+- **[Prompts en inglés](prompts/en.md)**: trae los mismos 13 prompts en inglés, con los ejemplos también traducidos.
+- **[Prompts en español](prompts/es.md)**: trae los mismos 13 prompts en español, listos para copiar y pegar.
+
 ## El proceso, de principio a fin
 
 Leyenda: 🧠 sesión con Nei · ⚙️ script/temporizador · 🤖 `claude -p` / subagente
